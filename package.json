@@ -1,0 +1,27 @@
+{
+  "name": "testbackend",
+  "version": "1.0.0",
+  "description": "test app to deploy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baitrohan/testbackend.git"
+  },
+  "keywords": [
+    "node",
+    "rohan"
+  ],
+  "author": "rohan bait",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/baitrohan/testbackend/issues"
+  },
+  "homepage": "https://github.com/baitrohan/testbackend#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
